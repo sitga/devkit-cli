@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: devkit-cli
+Version: 1.0.0
+Summary: A powerful CLI toolkit for developers
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: typer>=0.9.0
+Requires-Dist: rich>=13.0.0
+Requires-Dist: psutil>=5.9.0
+
+# devkit-cli
