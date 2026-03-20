@@ -1,0 +1,3 @@
+[console_scripts]
+devkit = devkit_cli.cli:app
+devkit-cli = devkit_cli.cli:app

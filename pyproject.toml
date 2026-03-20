@@ -1,0 +1,42 @@
+[project]
+name = "devkit-cli"
+version = "1.0.0"
+description = "开发者工具集命令行工具 - 系统信息、文件重命名、任务管理"
+authors = [
+  { name="Developer", email="dev@example.com" }
+]
+readme = "README.md"
+license = { file="LICENSE" }
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Operating System :: OS Independent",
+    "Topic :: Utilities",
+    "Topic :: System :: Shells",
+    "Intended Audience :: Developers",
+    "Environment :: Console",
+]
+
+dependencies = [
+    "typer>=0.9.0",
+    "rich>=13.0.0",
+    "psutil>=5.9.0",
+]
+
+[project.scripts]
+devkit-cli = "devkit_cli.cli:app"
+devkit = "devkit_cli.cli:app"
+
+[project.urls]
+Homepage = "https://github.com/example/devkit-cli"
+"Bug Tracker" = "https://github.com/example/devkit-cli/issues"
+
+[tool.setuptools]
+packages = ["devkit_cli"]
