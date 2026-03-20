@@ -1,0 +1,27 @@
+Metadata-Version: 2.4
+Name: devkit-cli
+Version: 1.0.0
+Summary: 开发者工具集命令行工具 - 系统信息、文件重命名、任务管理
+Author-email: Developer <dev@example.com>
+Project-URL: Homepage, https://github.com/example/devkit-cli
+Project-URL: Bug Tracker, https://github.com/example/devkit-cli/issues
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Programming Language :: Python :: 3.13
+Classifier: Programming Language :: Python :: 3.14
+Classifier: Operating System :: OS Independent
+Classifier: Topic :: Utilities
+Classifier: Topic :: System :: Shells
+Classifier: Intended Audience :: Developers
+Classifier: Environment :: Console
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: typer>=0.9.0
+Requires-Dist: rich>=13.0.0
+Requires-Dist: psutil>=5.9.0
+
+# devkit-cli
